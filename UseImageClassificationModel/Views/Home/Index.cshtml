@@ -1,0 +1,14 @@
+﻿<form enctype="multipart/form-data" method="post" action="/Home/Index">
+    <dl>
+        <dt>
+            <label>Please Select File</label>
+        </dt>
+        <dd>
+            <input name="image" type="file" />
+         
+        </dd>
+    </dl>
+    <input asp-page-handler="Upload" class="btn" type="submit" value="Upload" />
+</form>
+<h2>@ViewBag.Result </h2>
+<h2> Score: @ViewBag.Scores</h2>
